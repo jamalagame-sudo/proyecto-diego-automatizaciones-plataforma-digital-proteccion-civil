@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; background-color: #f3f4f6; margin: 0; }
+.login-body { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.dashboard-body { padding: 20px; }
+.login-box { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 100%; max-width: 350px; }
+.container { background: white; padding: 20px; border-radius: 8px; max-width: 800px; margin: auto; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+h2 { text-align: center; color: #1f2937; }
+label { display: block; margin-bottom: 5px; color: #4b5563; font-size: 14px; }
+input { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #d1d5db; border-radius: 4px; box-sizing: border-box; }
+button { width: 100%; padding: 10px; background-color: #2563eb; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+button:hover { background-color: #1d4ed8; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
+th { background-color: #2563eb; color: white; }
+.btn { padding: 5px 10px; text-decoration: none; border-radius: 3px; color: white; font-size: 14px; }
+.btn-crear { background-color: #10b981; border: none; padding: 10px; cursor: pointer; display: inline-block; width: auto; }
+.btn-rojo { background-color: #ef4444; }
+.btn-azul { background-color: #3b82f6; }
+.header-flex { display: flex; justify-content: space-between; align-items: center; }
